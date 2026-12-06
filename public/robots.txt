@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# TODO: replace your-domain.com with your real domain
-Sitemap: https://your-domain.com/sitemap.xml
+Sitemap: https://portfolio-weld-omega-61.vercel.app/sitemap.xml
