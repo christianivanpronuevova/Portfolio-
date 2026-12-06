@@ -1,15 +1,14 @@
 import Navbar from './sections/Navbar'
 import Hero from './sections/Hero'
 import About from './sections/About'
-import Services from './sections/Services'
-import WebDevelopment from './sections/WebDevelopment'
 import Skills from './sections/Skills'
-import Projects from './sections/Projects'
 import Experience from './sections/Experience'
-import Process from './sections/Process'
+import Projects from './sections/Projects'
+import WebShowcase from './sections/WebShowcase'
 import Contact from './sections/Contact'
 import Footer from './sections/Footer'
 
+// One continuous page. Section order = order below.
 export default function App() {
   return (
     <>
@@ -20,12 +19,10 @@ export default function App() {
       <main id="main">
         <Hero />
         <About />
-        <Services />
-        <WebDevelopment />
         <Skills />
-        <Projects />
         <Experience />
-        <Process />
+        <Projects />
+        <WebShowcase />
         <Contact />
       </main>
       <Footer />

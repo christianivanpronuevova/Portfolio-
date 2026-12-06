@@ -9,13 +9,20 @@ import { FoldersDemo, LeadsDemo, AiDemo } from '../components/ProjectDemos'
 const demos = { folders: FoldersDemo, leads: LeadsDemo, ai: AiDemo }
 
 function TypeBadge({ type, dark }) {
+  if (type === 'learning') {
+    return (
+      <span className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-semibold ${dark ? 'bg-paper/90 text-accent-deep' : 'bg-accent-soft text-accent-deep'}`}>
+        <BadgeCheck size={12} aria-hidden="true" /> Hands-on project
+      </span>
+    )
+  }
   return type === 'demo' ? (
     <span className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-semibold ${dark ? 'bg-paper/90 text-ink' : 'bg-clay-soft text-clay'}`}>
       <FlaskConical size={12} aria-hidden="true" /> Demonstration
     </span>
   ) : (
     <span className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-semibold ${dark ? 'bg-paper/90 text-accent-deep' : 'bg-accent-soft text-accent-deep'}`}>
-      <BadgeCheck size={12} aria-hidden="true" /> Real project
+      <BadgeCheck size={12} aria-hidden="true" /> Client work
     </span>
   )
 }
@@ -149,10 +156,10 @@ export default function Projects() {
       <div className="container-x">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <SectionHeading
-            index="05"
-            eyebrow="Featured projects"
-            title="Selected work and practical demonstrations."
-            intro="A real website project, plus demonstrations of how I organize content, research leads, and use AI in my workflow. Demonstrations are clearly labelled and are not client work."
+            index="04"
+            eyebrow="Work & demonstrations"
+            title="Featured projects."
+            intro="A hands-on website project from my learning, plus demonstrations of how I organize content, research leads, and use AI tools. Demonstrations are clearly labelled and are not client work."
           />
         </div>
         <div className="mt-14 grid gap-x-6 gap-y-16 md:grid-cols-2 lg:grid-cols-3">

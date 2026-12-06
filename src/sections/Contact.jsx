@@ -88,10 +88,10 @@ export default function Contact() {
       <div aria-hidden="true" className="pointer-events-none absolute -left-40 top-20 h-96 w-96 rounded-full bg-accent-soft/60 blur-3xl" />
       <div className="container-x relative">
         <SectionHeading
-          index="08"
+          index="06"
           eyebrow="Contact"
-          title="Have a Project in Mind? Let’s Work Together."
-          intro="Whether you need reliable remote support, help with lead generation, or a new website for your business, send me a message and I’ll reply by email."
+          title="Let’s talk."
+          intro="I’m glad to hear about remote roles and virtual assistant, operations, or lead generation work. Email is the best way to reach me, or use the form below."
         />
 
         <div className="mt-14 grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
@@ -124,20 +124,8 @@ export default function Contact() {
               </ul>
             )}
 
-            <div className="card p-6 sm:p-7">
-              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-muted">What happens next</p>
-              <ol className="mt-4 space-y-3">
-                {['You send a short message about your project or the support you need.', 'I reply by email to ask questions and understand the scope.', 'We agree on the tasks, timeline, and how we’ll work together.'].map((t, i) => (
-                  <li key={t} className="flex gap-3 text-[0.95rem] leading-relaxed text-ink-soft">
-                    <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-accent-soft font-mono text-[11px] font-semibold text-accent-deep">{i + 1}</span>
-                    {t}
-                  </li>
-                ))}
-              </ol>
-            </div>
-
             <p className="flex items-center gap-2 px-1 text-sm text-muted">
-              <MapPin size={15} aria-hidden="true" /> {profile.location} · remote-first
+              <MapPin size={15} aria-hidden="true" /> {profile.location}
             </p>
           </Reveal>
 
@@ -146,10 +134,10 @@ export default function Contact() {
               <Field label="Name" id="name" autoComplete="name" placeholder="Your name" value={form.name} onChange={update} error={errors.name} />
               <Field label="Email" id="email" type="email" autoComplete="email" placeholder="you@company.com" value={form.email} onChange={update} error={errors.email} />
               <div className="sm:col-span-2">
-                <Field label="Subject" id="subject" placeholder="e.g. Website for my business" value={form.subject} onChange={update} error={errors.subject} />
+                <Field label="Subject" id="subject" placeholder="e.g. Virtual assistant role" value={form.subject} onChange={update} error={errors.subject} />
               </div>
               <div className="sm:col-span-2">
-                <Field label="Message" id="message" as="textarea" rows={5} placeholder="Tell me a little about your project or the support you need…" value={form.message} onChange={update} error={errors.message} />
+                <Field label="Message" id="message" as="textarea" rows={5} placeholder="Tell me a little about the role or the support you need…" value={form.message} onChange={update} error={errors.message} />
               </div>
               <div className="flex flex-col gap-3 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
                 <p className="text-xs text-muted">

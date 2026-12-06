@@ -34,19 +34,20 @@ Open **`src/content/siteConfig.js`**. Every section of the site reads from it, a
 | Profile photo                    | `profile.photo` (file goes in `public/images/`) |
 | Résumé download button           | `profile.resumeUrl` (put the PDF in `public/`)  |
 | Email, LinkedIn, Upwork, Facebook | `contact` (empty `''` hides the link)          |
-| Hero headline and intro          | `hero`                                          |
+| Roles and "Also" line           | `profile.roles`, `profile.additional`           |
+| Hero intro and quick facts       | `hero`                                          |
 | About text                       | `about`                                         |
-| Services                         | `services`                                      |
-| Website-development section      | `webDev`                                        |
-| Skills                           | `skills`                                        |
+| Areas of work (About section)    | `services` (`level`: core / additional / learning) |
+| Skills and their groups          | `skills`, `skillLevels`                         |
+| Website-development showcase     | `webDev` (screenshots in `webDev.showcase`)     |
 | Projects                         | `projects`                                      |
 | Experience (dates, companies)    | `experience`                                    |
-| Work process                     | `workProcess`                                   |
+| Navigation links                 | `navLinks`                                      |
 
 **Photo tip:** the current photo is `public/images/profile.webp`, a circular crop. To replace it, save a
 square image (at least 800×800 px) as `public/images/profile.webp` or change `profile.photo`.
 
-**Icons:** services and skills use icon names from https://lucide.dev/icons. If you pick a new icon,
+**Icons:** areas of work and skills use icon names from https://lucide.dev/icons. If you pick a new icon,
 add it to the list at the top of `src/components/Icon.jsx`.
 
 **Colours and fonts:** edit the tokens at the top of `src/index.css`.
@@ -62,7 +63,7 @@ In `siteConfig.js`, copy one project block inside `projects: [ ... ]`, paste it 
   id: 'my-new-project',                 // unique, no spaces
   title: 'Bakery Landing Page',
   category: 'Website Development',
-  type: 'client',                       // 'client' = real work, 'demo' = demonstration badge
+  type: 'learning',                     // 'learning' = hands-on project, 'demo' = demonstration, 'client' = real client work
   summary: 'One or two sentences shown on the card.',
   description: ['Paragraph shown in the details window.', 'Another paragraph.'],
   highlights: ['Responsive design', 'Landing page'],
@@ -129,8 +130,8 @@ portfolio/
     ├── content/siteConfig.js  ← ALL YOUR CONTENT
     ├── index.css              Design tokens (colours, fonts)
     ├── App.jsx                Section order
-    ├── sections/              Navbar, Hero, About, Services, WebDevelopment,
-    │                          Skills, Projects, Experience, Process, Contact, Footer
+    ├── sections/              Navbar, Hero, About, Skills, Experience,
+    │                          Projects, WebShowcase, Contact, Footer
     ├── components/            Reusable pieces (icons, covers, project demos…)
     └── hooks/                 Active-section tracking for the navigation
 ```

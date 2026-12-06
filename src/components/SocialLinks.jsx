@@ -13,8 +13,8 @@ export function getSocials() {
   return list
 }
 
-export default function SocialLinks({ className = '', dark = false }) {
-  const socials = getSocials()
+export default function SocialLinks({ className = '', dark = false, noEmail = false }) {
+  const socials = getSocials().filter((s) => !(noEmail && s.label === 'Email'))
   if (!socials.length) return null
   return (
     <ul className={`flex flex-wrap gap-2 ${className}`}>

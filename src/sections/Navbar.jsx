@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
-import { Menu, X, ArrowUpRight } from 'lucide-react'
-import { navLinks, profile } from '../content/siteConfig'
+import { Menu, X, Mail } from 'lucide-react'
+import { navLinks, profile, contact } from '../content/siteConfig'
 import useActiveSection from '../hooks/useActiveSection'
 
 const ids = navLinks.map((l) => l.href.slice(1))
@@ -36,7 +36,7 @@ export default function Navbar() {
           <span className="grid h-9 w-9 place-items-center rounded-full bg-ink text-[0.78rem] font-semibold tracking-wide text-paper transition-colors group-hover:bg-accent">
             {profile.initials}
           </span>
-          <span className="hidden text-[0.95rem] font-semibold tracking-tight sm:block">{profile.shortName}</span>
+          <span className="text-[0.95rem] font-semibold tracking-tight">{profile.fullName}</span>
         </a>
 
         <ul className="hidden items-center gap-1 lg:flex">
@@ -64,9 +64,11 @@ export default function Navbar() {
         </ul>
 
         <div className="flex items-center gap-2">
-          <a href="#contact" className="btn-primary hidden !px-5 !py-2.5 sm:inline-flex">
-            Let’s Work Together <ArrowUpRight size={16} />
-          </a>
+          {contact.email && (
+            <a href={`mailto:${contact.email}`} className="hidden items-center gap-2 rounded-full border border-line px-4 py-2 text-sm font-medium text-ink-soft transition-colors hover:border-ink hover:text-ink sm:inline-flex">
+              <Mail size={15} aria-hidden="true" /> Email me
+            </a>
+          )}
           <button
             type="button"
             className="grid h-11 w-11 place-items-center rounded-full border border-line lg:hidden"
@@ -103,9 +105,11 @@ export default function Navbar() {
               </li>
             ))}
           </ul>
-          <a href="#contact" onClick={() => setOpen(false)} tabIndex={open ? 0 : -1} className="btn-primary mt-8 w-full !py-4">
-            Let’s Work Together <ArrowUpRight size={16} />
-          </a>
+          {contact.email && (
+            <a href={`mailto:${contact.email}`} tabIndex={open ? 0 : -1} className="mt-8 flex items-center gap-2 break-all text-sm text-muted">
+              <Mail size={16} aria-hidden="true" /> {contact.email}
+            </a>
+          )}
         </div>
       </div>
     </header>

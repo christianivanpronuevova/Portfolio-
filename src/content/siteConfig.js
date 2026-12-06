@@ -17,13 +17,10 @@ export const profile = {
   shortName: 'Christian Ivan',
   initials: 'CI',
   location: 'Bulacan, Philippines',
-  // Shown under your name in the hero and footer
-  roles: [
-    'Virtual Assistant',
-    'Digital Operations Specialist',
-    'Website Developer',
-    'AI Tools Specialist',
-  ],
+  // Your main professional identity (shown large under your name and in the footer)
+  roles: ['Virtual Assistant', 'Digital Operations', 'Lead Generation'],
+  // Additional capabilities (shown smaller, below the roles)
+  additional: ['AI Tools', 'AI Prompting', 'Beginner Website Development'],
   // Your photo. Put a square-ish image (at least 800×1000px) in /public/images/
   // and set e.g. photo: '/images/profile.jpg'. Leave "" to show the placeholder.
   photo: '/images/profile.webp', // circular portrait (transparent corners)
@@ -56,18 +53,15 @@ export const contact = {
    3. HERO (first screen)
    -------------------------------------------------------------------------- */
 export const hero = {
-  eyebrow: 'Remote digital professional · Bulacan, Philippines',
-  headline:
-    'Your Reliable Partner in Digital Operations, Website Development & Business Support.',
-  // The words below get the accent colour inside the headline
-  highlight: 'Digital Operations',
+  // Short line above your name
+  greeting: 'Hello, I’m',
   intro:
-    "I'm Christian Ivan, a remote digital professional helping businesses stay organized, improve their workflows, and build their online presence through virtual assistance, digital operations, website development, and AI-powered solutions.",
-  // Small facts shown under the buttons. Keep them true — no invented numbers.
+    'A remote virtual assistant with nearly three years of experience in digital operations, content management, and lead generation. I help teams stay organized and keep digital work running smoothly. I’m also learning website development, building my first sites with the help of AI tools.',
+  // Small facts shown under the intro. Keep them true — no invented numbers.
   facts: [
-    { label: 'Remote experience', value: 'Nearly 3 years' },
-    { label: 'Focus', value: 'Operations + Web' },
-    { label: 'Based in', value: 'Philippines' },
+    { label: 'Experience', value: 'Nearly 3 years remote' },
+    { label: 'Core work', value: 'VA · Operations · Leads' },
+    { label: 'Currently learning', value: 'Web development' },
   ],
 }
 
@@ -75,83 +69,73 @@ export const hero = {
    4. ABOUT
    -------------------------------------------------------------------------- */
 export const about = {
-  title: 'Organized systems, careful work, and a builder’s curiosity.',
+  title: 'Organized, reliable, and detail-focused.',
   paragraphs: [
     'For nearly three years I have worked remotely in digital operations, content management, administrative support, and lead generation. My day-to-day has involved keeping large volumes of digital content organized, tracked, uploaded, and quality-checked so that teams can rely on what they find.',
     'I have supported both lead generation and content teams: researching prospects, collecting and organizing lead data, fulfilling content requests, and maintaining structured folders in Google Drive and Dropbox. I am comfortable with repetitive, detail-heavy workflows, following standard operating procedures, and juggling multiple responsibilities without losing accuracy.',
-    'Alongside operations work, I build websites. Using AI-assisted tools such as Claude and ChatGPT together with React, Vite, and Tailwind CSS, I create clean, responsive sites for small businesses and individuals. My first business website was for a nail salon, Nail Alchemy, and I keep growing this skill with every project.',
+    'Outside my core work, I use AI tools like Claude and ChatGPT every day, and I’m learning website development. I’m a beginner: I create websites with AI tools doing much of the coding, while I plan the content, review the results, and test them on different screens. My first hands-on project is a website for a nail salon, Nail Alchemy.',
   ],
   highlights: [
     'Nearly 3 years of remote work',
     'Supported remote content & lead generation teams',
     'High-volume digital asset organization',
-    'Hands-on, AI-assisted website development',
     'Strong attention to detail and SOPs',
     'Clear, reliable team communication',
+    'Daily use of AI tools',
   ],
+  // Headings for the two lists beside the About text
+  coreTitle: 'Professional experience',
+  developingTitle: 'Additional & developing skills',
 }
 
 /* --------------------------------------------------------------------------
-   5. SERVICES
+   5. AREAS OF WORK  (shown as a list inside the About section)
    icon = any icon name from https://lucide.dev/icons (PascalCase)
-   featured: true  → shown larger
    -------------------------------------------------------------------------- */
 export const services = [
-  {
-    icon: 'Code2',
-    title: 'Website Development',
-    description:
-      'Creating modern business websites, personal portfolios, landing pages, and responsive websites.',
-    details: [
-      'Business and portfolio websites',
-      'Landing pages for offers and services',
-      'Mobile-friendly, responsive layouts',
-      'Deployment preparation on Vercel',
-    ],
-    featured: true,
-    link: '#web-development',
-  },
+  // level: 'core' = established professional experience
+  //        'additional' = extra capability   'learning' = skill still developing
   {
     icon: 'Briefcase',
     title: 'Virtual Assistance',
-    description:
-      'Administrative support, task coordination, file management, and daily operational assistance.',
-    details: ['Inbox and task coordination', 'Data entry and documentation', 'File and folder management', 'Daily operational support'],
-  },
-  {
-    icon: 'Target',
-    title: 'Lead Generation',
-    description:
-      'Online research, prospect identification, data collection, and lead organization.',
-    details: ['Prospect research', 'Contact data collection', 'Spreadsheet organization', 'Lead list cleanup and tracking'],
+    level: 'core',
+    description: 'Administrative support, task coordination, file management, and daily operational assistance.',
   },
   {
     icon: 'Workflow',
     title: 'Digital Operations',
-    description:
-      'Workflow coordination, documentation, content tracking, and digital organization.',
-    details: ['Following and documenting SOPs', 'Content and task tracking', 'Workflow coordination', 'Structured digital systems'],
+    level: 'core',
+    description: 'Workflow coordination, documentation, content tracking, and digital organization.',
+  },
+  {
+    icon: 'Target',
+    title: 'Lead Generation',
+    level: 'core',
+    description: 'Online research, prospect identification, data collection, and lead organization.',
   },
   {
     icon: 'FolderKanban',
     title: 'Content Management',
-    description:
-      'Content organization, asset management, uploading, scheduling, and quality checking.',
-    details: ['Digital asset management', 'Uploading and scheduling', 'Quality checking', 'Google Drive & Dropbox organization'],
+    level: 'core',
+    description: 'Content organization, asset management, uploading, scheduling, and quality checking.',
   },
   {
     icon: 'AtSign',
-    title: 'Social Media Management',
-    description:
-      'Instagram account assistance, content coordination, and social media organization.',
-    details: ['Instagram account assistance', 'Content coordination', 'Posting schedules', 'Organized content libraries'],
+    title: 'Social Media Support',
+    level: 'core',
+    description: 'Instagram account assistance, content coordination, and social media organization.',
   },
   {
     icon: 'Sparkles',
-    title: 'AI-Assisted Solutions',
-    description:
-      'Using Claude, ChatGPT, and AI prompting to assist with website creation, research, productivity, and digital workflows.',
-    details: ['Prompting for research and writing', 'AI-assisted website building', 'Workflow and productivity support', 'Content structuring'],
+    title: 'AI Tools & Prompting',
+    level: 'additional',
+    description: 'Using Claude and ChatGPT for research, writing, productivity, and organizing digital workflows.',
+  },
+  {
+    icon: 'Code2',
+    title: 'Website Development',
+    level: 'learning',
+    description: 'Beginner. Creating simple, responsive websites with the help of AI tools, a skill I’m actively developing.',
   },
 ]
 
@@ -159,44 +143,68 @@ export const services = [
    6. WEBSITE DEVELOPMENT SECTION
    -------------------------------------------------------------------------- */
 export const webDev = {
-  title: 'Turning Ideas Into Professional Websites.',
+  eyebrow: 'Website development · learning',
+  title: 'Learning to build websites.',
   intro:
-    'I help small businesses, freelancers, and individuals establish a clear, professional online presence. From planning the page structure to preparing it for launch, I combine AI-assisted development with careful attention to layout, content, and mobile experience.',
+    'Website development is a skill I’m actively building, and I’m still a beginner. I create sites with AI tools like Claude and ChatGPT doing much of the coding, while I plan the structure and content, review each change, and test on desktop and mobile. These are my hands-on projects so far.',
+  practicedTitle: 'What I’ve practiced so far',
   capabilities: [
-    'Business websites',
-    'Portfolio websites',
-    'Landing pages',
-    'Responsive website design',
-    'Website layout customization',
-    'Service and product presentation',
-    'Website content structuring',
-    'AI-assisted development',
-    'Website testing',
-    'Deployment preparation',
+    'Planning a page’s sections and content',
+    'Writing prompts to create and refine a website',
+    'Adjusting layouts, text, and images',
+    'Checking how a site looks on phones and desktops',
+    'Publishing a site on Vercel',
   ],
-  tools: ['Claude', 'ChatGPT', 'React', 'Vite', 'Tailwind CSS', 'HTML', 'CSS', 'JavaScript', 'Vercel'],
-  cta: 'Need a Website for Your Business? Let’s Build It.',
+  toolsTitle: 'Tools I’ve used so far (with AI assistance)',
+  tools: ['Claude', 'ChatGPT', 'HTML & CSS (basics)', 'React', 'Next.js', 'Vite', 'Tailwind CSS', 'GitHub', 'Vercel'],
+  // Website screenshots shown in the showcase. Add more blocks to add more sites.
+  showcase: [
+    {
+      title: 'Nail Alchemy',
+      kind: 'Hands-on learning project · Nail salon website',
+      note: 'My first business website: a services menu, a filterable design gallery, an appointment request form, and a mobile-friendly layout, created with Claude’s help.',
+      desktop: '/images/projects/nail-alchemy-desktop.webp',
+      mobile: '/images/projects/nail-alchemy-mobile.webp',
+      url: '', // TODO: live link when available
+    },
+    {
+      title: 'This portfolio',
+      kind: 'Personal website · created with AI assistance',
+      note: 'A single-page résumé site built with Claude using React, Vite, and Tailwind CSS, and published on Vercel.',
+      desktop: '/images/projects/portfolio-desktop.webp',
+      mobile: '/images/projects/portfolio-mobile.webp',
+      url: 'https://portfolio-weld-omega-61.vercel.app',
+    },
+  ],
 }
 
 /* --------------------------------------------------------------------------
    7. SKILLS (no percentages — just honest lists)
    -------------------------------------------------------------------------- */
 export const skills = [
-  { category: 'Administrative', icon: 'ClipboardList', items: ['Data Entry', 'File Management', 'Documentation', 'Online Research', 'Task Coordination'] },
-  { category: 'Digital Operations', icon: 'Layers', items: ['Content Management', 'Digital Asset Management', 'Content Tracking', 'File Organization', 'Quality Checking'] },
-  { category: 'Marketing', icon: 'Target', items: ['Lead Generation', 'Instagram Management', 'Social Media Coordination'] },
-  { category: 'Website Development', icon: 'Code2', items: ['Website Creation', 'Responsive Design', 'Landing Pages', 'React', 'Vite', 'HTML', 'CSS', 'JavaScript', 'Tailwind CSS'] },
-  { category: 'AI & Productivity', icon: 'Sparkles', items: ['Claude', 'ChatGPT', 'AI Prompting', 'AI-Assisted Development', 'Workflow Assistance'] },
-  { category: 'Tools', icon: 'Wrench', items: ['Google Workspace', 'Google Drive', 'Google Sheets', 'Microsoft Office & Excel', 'Dropbox', 'CapCut', 'Telegram', 'Vercel'] },
+  // level: 'core' | 'additional' | 'learning'  (groups the cards under headings)
+  { category: 'Administrative', level: 'core', icon: 'ClipboardList', items: ['Data Entry', 'File Management', 'Documentation', 'Online Research', 'Task Coordination'] },
+  { category: 'Digital Operations', level: 'core', icon: 'Layers', items: ['Content Management', 'Digital Asset Management', 'Content Tracking', 'File Organization', 'Quality Checking'] },
+  { category: 'Lead Generation & Social', level: 'core', icon: 'Target', items: ['Lead Generation', 'Prospect Research', 'Instagram Management', 'Social Media Coordination'] },
+  { category: 'Tools', level: 'core', icon: 'Wrench', items: ['Google Workspace', 'Google Drive', 'Google Sheets', 'Microsoft Office & Excel', 'Dropbox', 'Telegram', 'CapCut (basic video editing)'] },
+  { category: 'AI & Productivity', level: 'additional', icon: 'Sparkles', items: ['Claude', 'ChatGPT', 'AI Prompting', 'Workflow Assistance'] },
+  { category: 'Website Development', level: 'learning', icon: 'Code2', items: ['AI-assisted website creation', 'HTML & CSS basics', 'Responsive layouts', 'React, Vite & Tailwind CSS with AI help', 'Publishing on Vercel'] },
 ]
+
+export const skillLevels = {
+  core: { title: 'Core professional skills', note: 'Used daily in nearly three years of remote work.' },
+  additional: { title: 'Additional capabilities', note: 'Tools I rely on to work faster and more accurately.' },
+  learning: { title: 'Currently learning', note: 'Beginner level, building with the help of AI tools.' },
+}
 
 /* --------------------------------------------------------------------------
    8. PROJECTS
    --------------------------------------------------------------------------
    To ADD a project: copy one block { ... }, paste it at the end of the list,
    and change the details.
-   • type: 'client'  → real work for a real business
-           'demo'    → demonstration / sample project (shows a "Demonstration" badge)
+   • type: 'client'   → paid work for a real business ("Client work" badge)
+           'learning' → hands-on learning project ("Hands-on project" badge)
+           'demo'     → demonstration / sample project ("Demonstration" badge)
    • image: '/images/projects/your-screenshot.jpg'  (leave "" for the designed cover)
    • cover: which designed cover to show when there is no image:
             'website' | 'folders' | 'leads' | 'ai'
@@ -209,16 +217,16 @@ export const projects = [
     id: 'nail-alchemy',
     title: 'Nail Alchemy Website',
     category: 'Website Development',
-    type: 'client',
+    type: 'learning',
     summary:
-      'A website project for a nail salon, designed to establish a professional online presence and showcase its services.',
+      'My first hands-on website project: a site for a nail salon, created with AI assistance while learning web development.',
     description: [
-      'Nail Alchemy is a nail salon that needed a professional online presence. I worked on a website that presents the business clearly, introduces its services, and makes it easy for visitors to find their way around on any device.',
-      'The site includes a hero introduction, an about section, a services menu, a filterable nail-design gallery, an appointment request form that prepares a message for the studio, and a contact section, all designed mobile-first.',
-      'It was built with an AI-assisted workflow using Claude: planning the structure and content, then shaping the layout, sections, and responsive behaviour into a finished website.',
+      'Nail Alchemy is a website I created for a nail salon. It is a hands-on project that shows what I have been learning: how to plan a business website, present its services clearly, and make it work well on phones and desktops.',
+      'The site includes an introduction, an about section, a services menu, a filterable nail-design gallery, an appointment request form that prepares a message for the studio, and a contact section.',
+      'I am a beginner in web development. I built this site with Claude, which wrote much of the code, while I planned the sections and content, reviewed and adjusted the results, and tested the layout.',
     ],
-    highlights: ['Website layout', 'Business presentation', 'Responsive design', 'Service presentation', 'Navigation', 'Design gallery with filters', 'Appointment request form', 'AI-assisted website development'],
-    tools: ['Claude', 'Next.js', 'React', 'Tailwind CSS', 'Responsive design'],
+    highlights: ['Website layout', 'Business presentation', 'Mobile-friendly design', 'Service presentation', 'Design gallery with filters', 'Appointment request form'],
+    tools: ['Claude (AI assistance)', 'Next.js', 'Tailwind CSS'],
     // Screenshots of the site's layout. Its photos are shown as soft colour
     // blocks here; replace with real screenshots from the live site if you like.
     image: '/images/projects/nail-alchemy-desktop.webp',
@@ -265,17 +273,17 @@ export const projects = [
   },
   {
     id: 'ai-website-development',
-    title: 'AI-Assisted Website Development',
-    category: 'AI & Technology',
+    title: 'Building Websites with AI Tools',
+    category: 'AI & Learning',
     type: 'demo',
     summary:
-      'How I use Claude and ChatGPT to plan, structure, build, and test websites, from first prompt to deployment-ready project.',
+      'How I use Claude and ChatGPT as a beginner to plan, create, and check simple websites step by step.',
     description: [
-      'This demonstration explains the workflow I use when building websites with AI tools. AI speeds up planning, writing, and coding, while I stay responsible for decisions, reviewing output, testing, and the final quality.',
-      'This portfolio website itself was produced with this AI-assisted approach using React, Vite, and Tailwind CSS.',
+      'This demonstration shows the step-by-step process I follow while learning website development. AI tools write much of the code; my part is describing what I need clearly, reviewing what comes back, asking for changes, and testing the result.',
+      'This portfolio website was created the same way, with Claude’s help.',
     ],
-    highlights: ['Website planning', 'Prompt engineering', 'Website development', 'Content structuring', 'Productivity'],
-    tools: ['Claude', 'ChatGPT', 'React', 'Vite', 'Tailwind CSS', 'Vercel'],
+    highlights: ['Website planning', 'AI prompting', 'Content structuring', 'Reviewing & testing', 'Learning by doing'],
+    tools: ['Claude', 'ChatGPT', 'Vercel'],
     image: '',
     cover: 'ai',
     demo: 'ai',
@@ -330,24 +338,14 @@ export const experience = [
 ]
 
 /* --------------------------------------------------------------------------
-   10. WORK PROCESS
-   -------------------------------------------------------------------------- */
-export const workProcess = [
-  { title: 'Understand', text: 'Understand the client’s needs, goals, and requirements.', icon: 'Compass' },
-  { title: 'Plan', text: 'Organize tasks, identify tools, and establish the workflow.', icon: 'ListChecks' },
-  { title: 'Execute', text: 'Complete the work with attention to detail and quality.', icon: 'Hammer' },
-  { title: 'Deliver', text: 'Review the result, make necessary adjustments, and deliver the finished work.', icon: 'PackageCheck' },
-]
-
-/* --------------------------------------------------------------------------
-   11. NAVIGATION (ids must match section ids)
+   10. NAVIGATION (ids must match section ids)
    -------------------------------------------------------------------------- */
 export const navLinks = [
   { label: 'Home', href: '#home' },
   { label: 'About', href: '#about' },
-  { label: 'Services', href: '#services' },
   { label: 'Skills', href: '#skills' },
-  { label: 'Projects', href: '#projects' },
   { label: 'Experience', href: '#experience' },
+  { label: 'Projects', href: '#projects' },
+  { label: 'Websites', href: '#websites' },
   { label: 'Contact', href: '#contact' },
 ]

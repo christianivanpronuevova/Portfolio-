@@ -151,8 +151,8 @@ export function LeadsDemo() {
 const aiSteps = [
   { title: 'Plan', prompt: 'Act as a web strategist. For a small nail salon, suggest a one-page website structure, the goal of each section, and the content the owner needs to provide.', out: 'Hero → About → Services menu → Gallery → Booking request → Contact. A checklist of photos, prices and opening hours to collect from the owner.' },
   { title: 'Structure content', prompt: 'Rewrite these service notes into short, friendly descriptions under 30 words each. Keep a premium but warm tone.', out: 'Clear service cards with consistent length and tone, ready to place into the layout.' },
-  { title: 'Build', prompt: 'Using React and Tailwind CSS, build a responsive services section with 3 columns on desktop and 1 on mobile. Use semantic HTML and accessible buttons.', out: 'A working component that I review, adjust to the design system, and test on different screen sizes.' },
-  { title: 'Test & refine', prompt: 'Review this page for accessibility, broken links, and mobile layout issues. List problems by priority.', out: 'A prioritized fix list. I verify each fix myself in the browser before deployment.' },
+  { title: 'Build', prompt: 'Using React and Tailwind CSS, build a responsive services section with 3 columns on desktop and 1 on mobile. Use semantic HTML and accessible buttons.', out: 'Code that I paste in, check in the browser, and refine with follow-up prompts until it looks right on phones and desktops.' },
+  { title: 'Test & refine', prompt: 'Review this page for accessibility, broken links, and mobile layout issues. List problems by priority.', out: 'A list of fixes to work through. I check each change in the browser before publishing.' },
 ]
 
 export function AiDemo() {
@@ -178,7 +178,7 @@ export function AiDemo() {
           <p className="mt-3 text-[15px] leading-relaxed text-ink-soft">{s.out}</p>
         </div>
       </div>
-      <p className="text-xs text-muted">Illustrative prompts showing my process. AI assists the work; I review, edit and test every result.</p>
+      <p className="text-xs text-muted">Illustrative prompts from my learning process. AI writes much of the code; I plan, review, and test the results.</p>
     </div>
   )
 }

@@ -5,32 +5,30 @@ import SocialLinks from '../components/SocialLinks'
 export default function Footer() {
   const year = new Date().getFullYear()
   return (
-    <footer className="bg-ink pt-20 text-paper">
+    <footer className="border-t border-line">
+      <div className="container-x flex flex-col gap-8 py-12 md:flex-row md:items-center md:justify-between">
+        <div>
+          <p className="display text-3xl">{profile.fullName}</p>
+          <p className="mt-2 text-sm text-muted">{profile.roles.join(' · ')}</p>
+        </div>
+        <nav aria-label="Footer">
+          <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+            {navLinks.map((l) => (
+              <li key={l.href}><a href={l.href} className="text-muted transition-colors hover:text-ink">{l.label}</a></li>
+            ))}
+          </ul>
+        </nav>
+      </div>
       <div className="container-x">
-        <div className="grid gap-12 border-b border-paper/10 pb-14 md:grid-cols-[1.4fr_1fr_auto]">
-          <div>
-            <p className="display text-4xl sm:text-5xl">{profile.fullName}</p>
-            <p className="mt-4 max-w-md text-sm leading-relaxed text-paper/60">{profile.roles.join(' · ')}</p>
-            <SocialLinks dark className="mt-6" />
-          </div>
-          <nav aria-label="Footer">
-            <p className="text-xs font-semibold uppercase tracking-[0.16em] text-paper/40">Navigate</p>
-            <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2 text-sm">
-              {navLinks.map((l) => (
-                <li key={l.href}><a href={l.href} className="text-paper/75 transition-colors hover:text-paper">{l.label}</a></li>
-              ))}
-            </ul>
-          </nav>
-          <div>
-            <a href="#home" className="inline-flex items-center gap-2 rounded-full border border-paper/20 px-4 py-2 text-sm text-paper/80 transition-colors hover:bg-paper hover:text-ink">
-              Back to top <ArrowUp size={15} aria-hidden="true" />
-            </a>
-          </div>
+      <div className="flex flex-col gap-4 border-t border-line py-6 text-xs text-muted sm:flex-row sm:items-center sm:justify-between">
+        <p>© {year} {profile.fullName} · {profile.location}</p>
+        <div className="flex items-center gap-3">
+          <SocialLinks />
+          <a href="#home" className="inline-flex items-center gap-1.5 rounded-full border border-line px-3 py-1.5 hover:border-ink hover:text-ink">
+            Top <ArrowUp size={13} aria-hidden="true" />
+          </a>
         </div>
-        <div className="flex flex-col gap-2 py-8 text-xs text-paper/45 sm:flex-row sm:justify-between">
-          <p>© {year} {profile.fullName}. All rights reserved.</p>
-          <p>{profile.location}</p>
-        </div>
+      </div>
       </div>
     </footer>
   )

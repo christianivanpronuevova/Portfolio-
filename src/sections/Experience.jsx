@@ -9,7 +9,7 @@ export default function Experience() {
     <section id="experience" className="section">
       <div className="container-x grid gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
         <div className="lg:sticky lg:top-28 lg:self-start">
-          <SectionHeading index="06" eyebrow="Experience" title="Nearly three years of remote work." intro={experienceSummary} />
+          <SectionHeading index="03" eyebrow="Experience" title="Nearly three years of remote work." intro={experienceSummary} />
           <Reveal delay={120} className="mt-10">
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-muted">What this experience built</p>
             <ul className="mt-4 flex flex-wrap gap-2">{strengths.map((s) => <li key={s} className="chip">{s}</li>)}</ul>
