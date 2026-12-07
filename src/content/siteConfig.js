@@ -165,7 +165,7 @@ export const webDev = {
       note: 'My first business website: a services menu, a filterable design gallery, an appointment request form, and a mobile-friendly layout, created with Claude’s help.',
       desktop: '/images/projects/nail-alchemy-desktop.webp',
       mobile: '/images/projects/nail-alchemy-mobile.webp',
-      url: '', // TODO: live link when available
+      url: 'https://nail-alchemy.vercel.app',
     },
     {
       title: 'This portfolio',
@@ -233,7 +233,7 @@ export const projects = [
     gallery: ['/images/projects/nail-alchemy-desktop.webp', '/images/projects/nail-alchemy-mobile.webp'],
     cover: 'website',
     coverLabel: 'Nail Alchemy',
-    liveUrl: '', // TODO: add the live website URL
+    liveUrl: 'https://nail-alchemy.vercel.app',
   },
   {
     id: 'content-organization',
