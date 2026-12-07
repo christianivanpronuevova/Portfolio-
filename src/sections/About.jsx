@@ -32,7 +32,7 @@ export default function About() {
     <section id="about" className="section">
       <div className="container-x">
         <SectionHeading index="01" eyebrow="About me" title={about.title} />
-        <div className="mt-12 grid gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-20">
+        <div className="mt-12 grid grid-cols-1 gap-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-20">
           <div className="space-y-6 text-base leading-[1.8] text-ink-soft sm:text-[1.075rem]">
             {about.paragraphs.map((p, i) => (
               <Reveal as="p" key={i} delay={i * 80} className={i === 0 ? 'text-lg text-ink sm:text-xl sm:leading-[1.7]' : ''}>

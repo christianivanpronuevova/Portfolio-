@@ -30,7 +30,7 @@ export default function WebShowcase() {
     <section id="websites" className="section relative overflow-hidden bg-ink text-paper">
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 opacity-[0.06] [background-image:linear-gradient(#fff_1px,transparent_1px),linear-gradient(90deg,#fff_1px,transparent_1px)] [background-size:64px_64px]" />
       <div className="container-x relative">
-        <div className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
+        <div className="grid grid-cols-1 gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
           <SectionHeading index="05" eyebrow={webDev.eyebrow} title={webDev.title} intro={webDev.intro} light />
           <Reveal delay={120}>
             <p className="mb-4 text-xs font-semibold uppercase tracking-[0.18em] text-paper/45">{webDev.practicedTitle}</p>
@@ -46,7 +46,7 @@ export default function WebShowcase() {
 
         <div className="mt-20 space-y-24">
           {webDev.showcase.map((site, i) => (
-            <Reveal key={site.title} className={`grid items-center gap-10 lg:grid-cols-[1.5fr_1fr] lg:gap-14 ${i % 2 ? 'lg:[&>*:first-child]:order-2' : ''}`}>
+            <Reveal key={site.title} className={`grid grid-cols-1 items-center gap-10 lg:grid-cols-[1.5fr_1fr] lg:gap-14 ${i % 2 ? 'lg:[&>*:first-child]:order-2' : ''}`}>
               <div className="relative pb-10 pr-4 sm:pr-10">
                 <Browser src={site.desktop} alt={`${site.title} desktop screenshot`} url={site.url} />
                 {site.mobile && (

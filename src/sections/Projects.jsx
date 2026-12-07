@@ -114,7 +114,7 @@ function ProjectModal({ project, onClose }) {
             <div className="relative mt-8 aspect-[16/9] overflow-hidden rounded-2xl border border-line"><ProjectCover project={project} /></div>
           ) : null}
 
-          <div className="mt-8 grid gap-10 lg:grid-cols-[1.4fr_1fr]">
+          <div className="mt-8 grid grid-cols-1 gap-10 lg:grid-cols-[1.4fr_1fr]">
             <div className="space-y-4 text-[1.02rem] leading-relaxed text-ink-soft">
               {project.description.map((d, i) => <p key={i}>{d}</p>)}
             </div>
@@ -162,7 +162,7 @@ export default function Projects() {
             intro="A hands-on website project from my learning, plus demonstrations of how I organize content, research leads, and use AI tools. Demonstrations are clearly labelled and are not client work."
           />
         </div>
-        <div className="mt-14 grid gap-x-6 gap-y-16 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-14 grid grid-cols-1 gap-x-6 gap-y-16 md:grid-cols-2 lg:grid-cols-3">
           {projects.map((p, i) => <ProjectCard key={p.id} p={p} i={i} onOpen={setActive} />)}
         </div>
       </div>

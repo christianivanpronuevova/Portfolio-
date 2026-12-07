@@ -34,8 +34,8 @@ export default function Hero() {
         <div className="animate-float absolute -right-32 top-16 h-[460px] w-[460px] rounded-full bg-accent-soft/60 blur-3xl" />
       </div>
 
-      <div className="container-x relative grid items-center gap-12 pb-20 pt-12 sm:pt-16 lg:min-h-[calc(100svh-72px)] lg:grid-cols-[1.35fr_0.65fr] lg:gap-16 lg:pb-24">
-        <div className="order-2 lg:order-1">
+      <div className="container-x relative grid grid-cols-1 items-center gap-12 pb-20 pt-12 sm:pt-16 lg:min-h-[calc(100svh-72px)] lg:grid-cols-[1.35fr_0.65fr] lg:gap-16 lg:pb-24">
+        <div className="order-2 min-w-0 lg:order-1">
           <Reveal>
             <p className="text-sm text-muted sm:text-base">{hero.greeting}</p>
           </Reveal>
@@ -47,11 +47,11 @@ export default function Hero() {
             </h1>
           </Reveal>
           <Reveal delay={140}>
-            <p className="mt-7 max-w-2xl text-lg font-medium leading-relaxed text-ink sm:text-xl">
+            <p className="mt-7 flex max-w-2xl flex-wrap items-baseline gap-x-2 gap-y-1 text-lg font-medium leading-relaxed text-ink sm:text-xl">
               {profile.roles.map((r, i) => (
-                <span key={r}>
-                  {i > 0 && <span className="mx-2 text-clay" aria-hidden="true">/</span>}
+                <span key={r} className="flex items-baseline gap-x-2">
                   <span className="whitespace-nowrap">{r}</span>
+                  {i < profile.roles.length - 1 && <span className="text-clay" aria-hidden="true">/</span>}
                 </span>
               ))}
             </p>

@@ -26,7 +26,7 @@ export default function Skills() {
                   </h3>
                   <p className="text-sm text-muted">{meta.note}</p>
                 </Reveal>
-                <div className={`mt-6 grid gap-4 ${groups.length > 1 ? 'sm:grid-cols-2' : ''} ${groups.length > 2 ? 'lg:grid-cols-4' : ''}`}>
+                <div className={`mt-6 grid grid-cols-1 gap-4 ${groups.length > 1 ? 'sm:grid-cols-2' : ''} ${groups.length > 2 ? 'lg:grid-cols-4' : ''}`}>
                   {groups.map((g, i) => (
                     <Reveal key={g.category} delay={(i % 4) * 70} className="card p-6">
                       <div className="flex items-center gap-3">

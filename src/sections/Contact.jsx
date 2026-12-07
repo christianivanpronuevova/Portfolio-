@@ -94,7 +94,7 @@ export default function Contact() {
           intro="I’m glad to hear about remote roles and virtual assistant, operations, or lead generation work. Email is the best way to reach me, or use the form below."
         />
 
-        <div className="mt-14 grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
+        <div className="mt-14 grid grid-cols-1 gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
           <Reveal className="space-y-4">
             {contact.email && (
               <div className="card p-6 sm:p-7">
