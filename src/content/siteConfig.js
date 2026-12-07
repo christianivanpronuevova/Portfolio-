@@ -227,8 +227,7 @@ export const projects = [
     ],
     highlights: ['Website layout', 'Business presentation', 'Mobile-friendly design', 'Service presentation', 'Design gallery with filters', 'Appointment request form'],
     tools: ['Claude (AI assistance)', 'Next.js', 'Tailwind CSS'],
-    // Screenshots of the site's layout. Its photos are shown as soft colour
-    // blocks here; replace with real screenshots from the live site if you like.
+    // Screenshots of the live site (desktop and phone).
     image: '/images/projects/nail-alchemy-desktop.webp',
     gallery: ['/images/projects/nail-alchemy-desktop.webp', '/images/projects/nail-alchemy-mobile.webp'],
     cover: 'website',
