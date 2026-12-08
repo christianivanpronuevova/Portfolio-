@@ -39,7 +39,7 @@ export default function Navbar() {
           <span className="text-[0.95rem] font-semibold tracking-tight">{profile.fullName}</span>
         </a>
 
-        <ul className="hidden items-center gap-1 lg:flex">
+        <ul className="hidden items-center gap-1 xl:flex">
           {navLinks.map((l) => {
             const isActive = active === l.href.slice(1)
             return (
@@ -71,7 +71,7 @@ export default function Navbar() {
           )}
           <button
             type="button"
-            className="grid h-11 w-11 place-items-center rounded-full border border-line lg:hidden"
+            className="grid h-11 w-11 place-items-center rounded-full border border-line xl:hidden"
             aria-label={open ? 'Close menu' : 'Open menu'}
             aria-expanded={open}
             aria-controls="mobile-menu"
@@ -85,7 +85,7 @@ export default function Navbar() {
       {/* Mobile menu */}
       <div
         id="mobile-menu"
-        className={`lg:hidden overflow-hidden transition-[max-height,opacity] duration-500 ${
+        className={`xl:hidden overflow-hidden transition-[max-height,opacity] duration-500 ${
           open ? 'max-h-[calc(100dvh-72px)] opacity-100' : 'max-h-0 opacity-0'
         }`}
       >

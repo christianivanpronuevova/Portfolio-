@@ -213,6 +213,33 @@ export const animation = {
 }
 
 /* --------------------------------------------------------------------------
+   6c. AI PRODUCT ADS SECTION
+   To ADD an ad: copy one block in `ads`, change the details.
+   -------------------------------------------------------------------------- */
+export const productAds = {
+  eyebrow: 'Product ads · learning',
+  title: 'AI Product Ads',
+  intro:
+    'Short vertical ads I made with AI video tools while learning. I write the idea and the tagline, plan each shot, and pick and edit the takes that work best. These are concept ads, not client work.',
+  ads: [
+    {
+      title: 'Noir Atlas',
+      kind: 'Perfume concept ad · 16 s',
+      note: 'A dark, warm fragrance ad: amber light, desert dunes, and the line “Wear somewhere.”',
+      video: '/videos/noir-atlas.mp4',
+      poster: '/images/ads/noir-atlas-poster.webp',
+    },
+    {
+      title: 'Orbit Cold Brew',
+      kind: 'Coffee concept ad · 17 s',
+      note: 'An empty glass, ice, and a slow pour that ends on the line “Cold. Smooth. Orbit.”',
+      video: '/videos/orbit-cold-brew.mp4',
+      poster: '/images/ads/orbit-cold-brew-poster.webp',
+    },
+  ],
+}
+
+/* --------------------------------------------------------------------------
    7. SKILLS (no percentages — just honest lists)
    -------------------------------------------------------------------------- */
 export const skills = [
@@ -380,5 +407,6 @@ export const navLinks = [
   { label: 'Projects', href: '#projects' },
   { label: 'Websites', href: '#websites' },
   { label: 'Animation', href: '#animation' },
+  { label: 'Ads', href: '#ads' },
   { label: 'Contact', href: '#contact' },
 ]

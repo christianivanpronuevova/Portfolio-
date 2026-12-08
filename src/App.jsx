@@ -6,6 +6,7 @@ import Experience from './sections/Experience'
 import Projects from './sections/Projects'
 import WebShowcase from './sections/WebShowcase'
 import Animation from './sections/Animation'
+import ProductAds from './sections/ProductAds'
 import Contact from './sections/Contact'
 import Footer from './sections/Footer'
 
@@ -25,6 +26,7 @@ export default function App() {
         <Projects />
         <WebShowcase />
         <Animation />
+        <ProductAds />
         <Contact />
       </main>
       <Footer />
