@@ -135,7 +135,7 @@ export const services = [
     icon: 'Code2',
     title: 'Website Development',
     level: 'learning',
-    description: 'Beginner. Creating simple, responsive websites with the help of AI tools, a skill I’m actively developing.',
+    description: 'Beginner. Creating simple, responsive websites, a skill I’m actively developing.',
   },
 ]
 
@@ -146,7 +146,7 @@ export const webDev = {
   eyebrow: 'Website development · learning',
   title: 'Learning to build websites.',
   intro:
-    'Website development is a skill I’m actively building, and I’m still a beginner. I create sites with AI tools like Claude and ChatGPT doing much of the coding, while I plan the structure and content, review each change, and test on desktop and mobile. These are my hands-on projects so far.',
+    'Website development is a skill I’m actively building, and I’m still a beginner. I build sites with help from AI tools like Claude, while I plan the structure and content, review each change, and test on desktop and mobile. These are my hands-on projects so far.',
   practicedTitle: 'What I’ve practiced so far',
   capabilities: [
     'Planning a page’s sections and content',
@@ -155,25 +155,17 @@ export const webDev = {
     'Checking how a site looks on phones and desktops',
     'Publishing a site on Vercel',
   ],
-  toolsTitle: 'Tools I’ve used so far (with AI assistance)',
-  tools: ['Claude', 'ChatGPT', 'HTML & CSS (basics)', 'React', 'Next.js', 'Vite', 'Tailwind CSS', 'GitHub', 'Vercel'],
+  toolsTitle: 'Tools I’ve used so far',
+  tools: ['HTML & CSS (basics)', 'React', 'Next.js', 'Vite', 'Tailwind CSS', 'GitHub', 'Vercel'],
   // Website screenshots shown in the showcase. Add more blocks to add more sites.
   showcase: [
     {
       title: 'Nail Alchemy',
       kind: 'Hands-on learning project · Nail salon website',
-      note: 'My first business website: a services menu, a filterable design gallery, an appointment request form, and a mobile-friendly layout, created with Claude’s help.',
+      note: 'My first business website: a services menu, a filterable design gallery, an appointment request form, and a mobile-friendly layout.',
       desktop: '/images/projects/nail-alchemy-desktop.webp',
       mobile: '/images/projects/nail-alchemy-mobile.webp',
       url: 'https://nail-alchemy.vercel.app',
-    },
-    {
-      title: 'This portfolio',
-      kind: 'Personal website · created with AI assistance',
-      note: 'A single-page résumé site built with Claude using React, Vite, and Tailwind CSS, and published on Vercel.',
-      desktop: '/images/projects/portfolio-desktop.webp',
-      mobile: '/images/projects/portfolio-mobile.webp',
-      url: 'https://portfolio-weld-omega-61.vercel.app',
     },
   ],
 }
@@ -212,7 +204,7 @@ export const animation = {
   wip: {
     title: 'The Employee Who Trained His Replacement (3D)',
     label: 'Work in progress',
-    note: 'My first try at a 3D short: an office set and three characters, made with AI help. It isn’t finished yet, so this is an early preview.',
+    note: 'My first try at a 3D short: an office set and three characters. It isn’t finished yet, so this is an early preview.',
     video: '/videos/office-3d-wip.mp4',
     poster: '/images/animation/office-3d-wip-poster.webp',
     image: '/images/animation/character-lineup-3d.webp',
@@ -230,13 +222,13 @@ export const skills = [
   { category: 'Lead Generation & Social', level: 'core', icon: 'Target', items: ['Lead Generation', 'Prospect Research', 'Instagram Management', 'Social Media Coordination'] },
   { category: 'Tools', level: 'core', icon: 'Wrench', items: ['Google Workspace', 'Google Drive', 'Google Sheets', 'Microsoft Office & Excel', 'Dropbox', 'Telegram', 'CapCut (basic video editing)'] },
   { category: 'AI & Productivity', level: 'additional', icon: 'Sparkles', items: ['Claude', 'ChatGPT', 'AI Prompting', 'Workflow Assistance'] },
-  { category: 'Website Development', level: 'learning', icon: 'Code2', items: ['AI-assisted website creation', 'HTML & CSS basics', 'Responsive layouts', 'React, Vite & Tailwind CSS with AI help', 'Publishing on Vercel'] },
+  { category: 'Website Development', level: 'learning', icon: 'Code2', items: ['Building simple websites', 'HTML & CSS basics', 'Responsive layouts', 'React, Vite & Tailwind CSS (basics)', 'Publishing on Vercel'] },
 ]
 
 export const skillLevels = {
   core: { title: 'Core professional skills', note: 'Used daily in nearly three years of remote work.' },
   additional: { title: 'Additional capabilities', note: 'Tools I rely on to work faster and more accurately.' },
-  learning: { title: 'Currently learning', note: 'Beginner level, building with the help of AI tools.' },
+  learning: { title: 'Currently learning', note: 'Beginner level, learning by building.' },
 }
 
 /* --------------------------------------------------------------------------
@@ -261,14 +253,14 @@ export const projects = [
     category: 'Website Development',
     type: 'learning',
     summary:
-      'My first hands-on website project: a site for a nail salon, created with AI assistance while learning web development.',
+      'My first hands-on website project: a site for a nail salon, built while learning web development.',
     description: [
       'Nail Alchemy is a website I created for a nail salon. It is a hands-on project that shows what I have been learning: how to plan a business website, present its services clearly, and make it work well on phones and desktops.',
       'The site includes an introduction, an about section, a services menu, a filterable nail-design gallery, an appointment request form that prepares a message for the studio, and a contact section.',
       'I am a beginner in web development. I built this site with Claude, which wrote much of the code, while I planned the sections and content, reviewed and adjusted the results, and tested the layout.',
     ],
     highlights: ['Website layout', 'Business presentation', 'Mobile-friendly design', 'Service presentation', 'Design gallery with filters', 'Appointment request form'],
-    tools: ['Claude (AI assistance)', 'Next.js', 'Tailwind CSS'],
+    tools: ['Next.js', 'Tailwind CSS', 'Claude'],
     // Screenshots of the live site (desktop and phone).
     image: '/images/projects/nail-alchemy-desktop.webp',
     gallery: ['/images/projects/nail-alchemy-desktop.webp', '/images/projects/nail-alchemy-mobile.webp'],
@@ -314,17 +306,16 @@ export const projects = [
   },
   {
     id: 'ai-website-development',
-    title: 'Building Websites with AI Tools',
-    category: 'AI & Learning',
+    title: 'How I Build a Website',
+    category: 'Website Development',
     type: 'demo',
     summary:
-      'How I use Claude and ChatGPT as a beginner to plan, create, and check simple websites step by step.',
+      'The steps I follow as a beginner to plan, build, and check a simple website.',
     description: [
-      'This demonstration shows the step-by-step process I follow while learning website development. AI tools write much of the code; my part is describing what I need clearly, reviewing what comes back, asking for changes, and testing the result.',
-      'This portfolio website was created the same way, with Claude’s help.',
+      'This demonstration shows the process I follow while learning website development: planning the sections, writing the content, building with help from AI tools, then reviewing and testing the result on desktop and mobile.',
     ],
-    highlights: ['Website planning', 'AI prompting', 'Content structuring', 'Reviewing & testing', 'Learning by doing'],
-    tools: ['Claude', 'ChatGPT', 'Vercel'],
+    highlights: ['Website planning', 'Content structuring', 'Clear instructions', 'Reviewing & testing', 'Learning by doing'],
+    tools: ['Claude', 'Vercel'],
     image: '',
     cover: 'ai',
     demo: 'ai',
