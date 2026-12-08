@@ -160,7 +160,7 @@ export function AiDemo() {
   const s = aiSteps[active]
   return (
     <div className="space-y-5">
-      <div className="flex flex-wrap gap-2" role="tablist" aria-label="AI workflow steps">
+      <div className="flex flex-wrap gap-2" role="tablist" aria-label="Website building steps">
         {aiSteps.map((st, i) => (
           <button key={st.title} type="button" role="tab" aria-selected={active === i} onClick={() => setActive(i)}
             className={`rounded-full px-4 py-2 text-sm font-medium transition-colors ${active === i ? 'bg-ink text-paper' : 'border border-line hover:border-ink/40'}`}>
@@ -178,7 +178,7 @@ export function AiDemo() {
           <p className="mt-3 text-[15px] leading-relaxed text-ink-soft">{s.out}</p>
         </div>
       </div>
-      <p className="text-xs text-muted">Illustrative prompts from my learning process. AI writes much of the code; I plan, review, and test the results.</p>
+      <p className="text-xs text-muted">Example prompts from my learning process. I plan each step, review the results, and test them.</p>
     </div>
   )
 }

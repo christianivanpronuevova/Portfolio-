@@ -306,16 +306,16 @@ export const projects = [
   },
   {
     id: 'ai-website-development',
-    title: 'Building Websites with AI Tools',
-    category: 'AI & Learning',
+    title: 'How I Build a Website',
+    category: 'Website Development',
     type: 'demo',
     summary:
-      'How I use Claude and ChatGPT as a beginner to plan, create, and check simple websites step by step.',
+      'The steps I follow as a beginner to plan, build, and check a simple website.',
     description: [
-      'This demonstration shows the step-by-step process I follow while learning website development. AI tools write much of the code; my part is describing what I need clearly, reviewing what comes back, asking for changes, and testing the result.',
+      'This demonstration shows the process I follow while learning website development: planning the sections, writing the content, building with help from AI tools, then reviewing and testing the result on desktop and mobile.',
     ],
-    highlights: ['Website planning', 'AI prompting', 'Content structuring', 'Reviewing & testing', 'Learning by doing'],
-    tools: ['Claude', 'ChatGPT', 'Vercel'],
+    highlights: ['Website planning', 'Content structuring', 'Clear instructions', 'Reviewing & testing', 'Learning by doing'],
+    tools: ['Claude', 'Vercel'],
     image: '',
     cover: 'ai',
     demo: 'ai',
