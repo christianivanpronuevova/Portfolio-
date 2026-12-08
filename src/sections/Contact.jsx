@@ -88,7 +88,7 @@ export default function Contact() {
       <div aria-hidden="true" className="pointer-events-none absolute -left-40 top-20 h-96 w-96 rounded-full bg-accent-soft/60 blur-3xl" />
       <div className="container-x relative">
         <SectionHeading
-          index="06"
+          index="07"
           eyebrow="Contact"
           title="Let’s talk."
           intro="I’m glad to hear about remote roles and virtual assistant, operations, or lead generation work. Email is the best way to reach me, or use the form below."

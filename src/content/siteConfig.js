@@ -179,6 +179,48 @@ export const webDev = {
 }
 
 /* --------------------------------------------------------------------------
+   6b. ANIMATION SECTION (AI-assisted learning projects)
+   To ADD a short: copy one block in `shorts`, change the details.
+   video/poster live in public/videos and public/images/animation.
+   -------------------------------------------------------------------------- */
+export const animation = {
+  eyebrow: 'Animation · learning',
+  title: 'Learning to make animated shorts.',
+  intro:
+    'Animation is something I’m exploring as a beginner. I make these short stories with AI tools like Claude doing much of the building, while I come up with the idea, plan the scenes, review each version, and decide what to change.',
+  shortsTitle: '2D animated shorts',
+  shorts: [
+    {
+      title: 'The Man Behind the Model',
+      note: 'A short story about a work-from-home chat job.',
+      video: '/videos/man-behind-the-model.mp4',
+      poster: '/images/animation/man-behind-the-model-poster.webp',
+    },
+    {
+      title: 'The Replacement',
+      note: 'A night-shift agent and the new AI at the office.',
+      video: '/videos/trained-replacement.mp4',
+      poster: '/images/animation/trained-replacement-poster.webp',
+    },
+    {
+      title: 'Voice Sold',
+      note: 'A voice artist and an AI voice that sounds like him.',
+      video: '/videos/voice-sold.mp4',
+      poster: '/images/animation/voice-sold-poster.webp',
+    },
+  ],
+  wip: {
+    title: 'The Employee Who Trained His Replacement (3D)',
+    label: 'Work in progress',
+    note: 'My first try at a 3D short: an office set and three characters, made with AI help. It isn’t finished yet, so this is an early preview.',
+    video: '/videos/office-3d-wip.mp4',
+    poster: '/images/animation/office-3d-wip-poster.webp',
+    image: '/images/animation/character-lineup-3d.webp',
+    imageAlt: '3D character lineup: an older manager, an office worker, and a robot',
+  },
+}
+
+/* --------------------------------------------------------------------------
    7. SKILLS (no percentages — just honest lists)
    -------------------------------------------------------------------------- */
 export const skills = [
@@ -346,5 +388,6 @@ export const navLinks = [
   { label: 'Experience', href: '#experience' },
   { label: 'Projects', href: '#projects' },
   { label: 'Websites', href: '#websites' },
+  { label: 'Animation', href: '#animation' },
   { label: 'Contact', href: '#contact' },
 ]
