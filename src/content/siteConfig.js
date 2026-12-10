@@ -171,6 +171,30 @@ export const webDev = {
 }
 
 /* --------------------------------------------------------------------------
+   6a. SHORT-FORM EDITS SECTION (direct link: /#short-form)
+   To ADD an edit: copy one block in `edits`, change the details.
+   video/poster live in public/videos and public/images/edits.
+   -------------------------------------------------------------------------- */
+export const shortForm = {
+  eyebrow: 'Short-form video editing',
+  title: 'Short-Form Edits',
+  intro:
+    'Vertical Reels and Shorts I edit in CapCut Desktop: a strong hook in the first seconds, tight pacing, word-by-word captions, keyframed punch-ins and clean sound design.',
+  edits: [
+    {
+      title: 'Why Your Dog Pulls on the Leash',
+      kind: 'Vertical Reel · 9:16 · 33 s',
+      label: 'Independent sample',
+      hook: 'Your dog isn’t pulling to be bad.',
+      note: 'A quick dog training tip: why dogs pull, the mistake owners make, and the simple fix. Built from licensed stock footage, with my own script, captions and sound design.',
+      disclaimer: 'This is an independently created portfolio sample, not a paid client project.',
+      video: '/videos/dog-leash-pulling.mp4',
+      poster: '/images/edits/dog-leash-pulling-poster.webp',
+    },
+  ],
+}
+
+/* --------------------------------------------------------------------------
    6b. ANIMATION SECTION (AI-assisted learning projects)
    To ADD a short: copy one block in `shorts`, change the details.
    video/poster live in public/videos and public/images/animation.
@@ -406,6 +430,7 @@ export const navLinks = [
   { label: 'Experience', href: '#experience' },
   { label: 'Projects', href: '#projects' },
   { label: 'Websites', href: '#websites' },
+  { label: 'Edits', href: '#short-form' },
   { label: 'Animation', href: '#animation' },
   { label: 'Ads', href: '#ads' },
   { label: 'Contact', href: '#contact' },
