@@ -5,6 +5,7 @@ import Skills from './sections/Skills'
 import Experience from './sections/Experience'
 import Projects from './sections/Projects'
 import WebShowcase from './sections/WebShowcase'
+import ShortForm from './sections/ShortForm'
 import Animation from './sections/Animation'
 import ProductAds from './sections/ProductAds'
 import Contact from './sections/Contact'
@@ -25,6 +26,7 @@ export default function App() {
         <Experience />
         <Projects />
         <WebShowcase />
+        <ShortForm />
         <Animation />
         <ProductAds />
         <Contact />

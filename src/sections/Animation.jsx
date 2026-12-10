@@ -7,7 +7,7 @@ export default function Animation() {
   return (
     <section id="animation" className="section bg-paper-2">
       <div className="container-x">
-        <SectionHeading index="06" eyebrow={animation.eyebrow} title={animation.title} intro={animation.intro} />
+        <SectionHeading index="07" eyebrow={animation.eyebrow} title={animation.title} intro={animation.intro} />
 
         <p className="mt-16 text-xs font-semibold uppercase tracking-[0.18em] text-muted">{animation.shortsTitle}</p>
         <div className="mt-6 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3">

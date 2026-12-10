@@ -6,7 +6,7 @@ export default function ProductAds() {
   return (
     <section id="ads" className="section bg-ink text-paper">
       <div className="container-x">
-        <SectionHeading index="07" eyebrow={productAds.eyebrow} title={productAds.title} intro={productAds.intro} light />
+        <SectionHeading index="08" eyebrow={productAds.eyebrow} title={productAds.title} intro={productAds.intro} light />
         <div className="mx-auto mt-16 grid max-w-3xl grid-cols-1 gap-12 sm:grid-cols-2">
           {productAds.ads.map((ad, i) => (
             <Reveal key={ad.title} delay={i * 80}>
